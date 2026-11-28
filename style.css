@@ -352,6 +352,7 @@ body {
 .sk-hero {
   position: relative;
   width: 100%;
+  min-height: 420px;
   background: #f3f4f6;
   overflow: hidden;
   padding-top: 3rem;
@@ -361,7 +362,8 @@ body {
 .sk-hero-bg {
   position: absolute;
   inset: 0;
-  background-image: url("../images/hero.webp");
+  z-index: 1;
+  background-image: url("images/hero.webp"); /* atau ../images/hero.webp jika CSS di subfolder */
   background-size: cover;
   background-position: center;
   opacity: 0.85;
