@@ -360,6 +360,47 @@
         </div>
       </div>
     </section>
+     <!-- FORM ULASAN  -->
+    <section class="sk-container sk-feedback-section" id="ulasan">
+      <div class="sk-feedback-card">
+        <h2 class="sk-feedback-title">Bagikan Ulasan Anda</h2>
+        <p class="sk-feedback-subtitle">
+          Bantu kami meningkatkan SiagaKita melalui ulasan, kritik, dan saran Anda.
+        </p>
+
+        <form id="skFeedbackForm">
+          <div class="sk-feedback-grid">
+            <div class="sk-feedback-field">
+              <label for="feedbackName">Nama (opsional)</label>
+              <input type="text" id="feedbackName" name="nama" placeholder="Masukkan nama Anda" />
+            </div>
+            <div class="sk-feedback-field">
+              <label for="feedbackEmail">Email (opsional)</label>
+              <input type="email" id="feedbackEmail" name="email" placeholder="nama@email.com" />
+            </div>
+          </div>
+
+          <div class="sk-feedback-field">
+            <label for="feedbackMessage">Ulasan / Feedback <span>*</span></label>
+            <textarea
+              id="feedbackMessage"
+              name="ulasan"
+              placeholder="Ceritakan pengalaman Anda atau tuliskan saran untuk SiagaKita..."
+              required></textarea>
+          </div>
+
+          <div class="sk-feedback-bottom">
+            <p class="sk-feedback-note">
+              Form ini bukan untuk laporan darurat. Jika membutuhkan bantuan segera, hubungi 112.
+            </p>
+            <button type="submit" class="sk-feedback-submit">Kirim Ulasan</button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
     <!-- FOOTER -->
     <footer id="tentang" class="sk-footer">
       <div class="sk-footer-inner">

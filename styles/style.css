@@ -2464,6 +2464,139 @@ body{
     gap: .75rem;
   }
 }
+/* ============================================================
+   10. FORM ULASAN
+   ============================================================ */
+.sk-feedback-section {
+  width: 92%;
+  max-width: 1660px;
+  margin: 0 auto;
+  padding: 34px 0 56px;
+  box-sizing: border-box;
+}
+
+.sk-feedback-card {
+  width: 100%;
+  box-sizing: border-box;
+  background: #f0e8da;
+  border: 1px solid #a00000;
+  border-radius: 10px;
+  padding: 28px 26px;
+}
+
+.sk-feedback-title {
+  color: #970707;
+  font-size: 1.05rem;
+  font-weight: 700;
+  margin: 0 0 5px;
+}
+
+.sk-feedback-subtitle {
+  color: #777;
+  font-size: 0.85rem;
+  margin: 0 0 24px;
+}
+
+.sk-feedback-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+}
+
+.sk-feedback-field {
+  margin-bottom: 18px;
+}
+
+.sk-feedback-field label {
+  display: block;
+  color: #242424;
+  font-size: 0.85rem;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.sk-feedback-field input,
+.sk-feedback-field textarea {
+  width: 100%;
+  box-sizing: border-box;
+  border: 1px solid #e5e5e5;
+  border-radius: 6px;
+  background: #fff;
+  color: #333;
+  font-family: inherit;
+  font-size: 0.85rem;
+  padding: 12px 14px;
+  outline: none;
+}
+
+.sk-feedback-field input {
+  height: 48px;
+}
+
+.sk-feedback-field textarea {
+  min-height: 92px;
+  resize: vertical;
+}
+
+.sk-feedback-field input:focus,
+.sk-feedback-field textarea:focus {
+  border-color: #970707;
+  box-shadow: 0 0 0 2px rgba(151, 7, 7, 0.08);
+}
+
+.sk-feedback-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.sk-feedback-note {
+  color: #777;
+  font-size: 0.8rem;
+  margin: 0;
+}
+
+.sk-feedback-submit {
+  border: none;
+  border-radius: 7px;
+  background: #a00000;
+  color: #fff;
+  font-size: 0.85rem;
+  font-weight: 600;
+  min-width: 165px;
+  padding: 13px 20px;
+  cursor: pointer;
+}
+
+.sk-feedback-submit:hover {
+  background: #790000;
+}
+
+@media (max-width: 575.98px) {
+  .sk-feedback-section {
+    width: 92%;
+    padding: 24px 0 40px;
+  }
+
+  .sk-feedback-card {
+    padding: 17px 14px;
+  }
+
+  .sk-feedback-grid {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  .sk-feedback-bottom {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .sk-feedback-submit {
+    width: 100%;
+  }
+}
 
 /* ============================================================
    9. FOOTER (lebar & jarak; gaya utama ada di footer.css)
