@@ -1,0 +1,510 @@
+
+.tas-page {
+  --ts-maroon: #7a0b0b;
+  --ts-red: #9b1111;
+  --ts-red-soft: #fbe9e9;
+  --ts-ink: #1c2230;
+  --ts-text: #5b6270;
+  --ts-muted: #8a909b;
+  --ts-line: #e6e2dd;
+  --ts-sand: #f1e7d9;
+  --ts-grey: #f5f6f8;
+  --ts-white: #ffffff;
+  --ts-radius: 16px;
+
+  font-family: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  color: var(--ts-ink);
+  background: var(--ts-white);
+}
+
+.ts-container {
+  width: 100%;
+  max-width: 1344px;
+  margin: 0 auto;
+  padding: 0 clamp(16px, 3.4vw, 48px);
+}
+
+.tas-page img {
+  display: block;
+  max-width: 100%;
+}
+
+/* ---------- Teks umum ---------- */
+
+.ts-eyebrow {
+  display: block;
+  margin-bottom: 10px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: var(--ts-red);
+}
+
+.tas-page h1,
+.tas-page h2,
+.tas-page h3 {
+  margin: 0;
+  color: var(--ts-maroon);
+  letter-spacing: -0.02em;
+}
+
+.ts-heading h2 {
+  font-size: clamp(26px, 3vw, 34px);
+  font-weight: 800;
+  margin-bottom: 10px;
+}
+
+.ts-heading p {
+  margin: 0;
+  font-size: 14px;
+  color: var(--ts-text);
+}
+
+
+/* ---------- Hero ---------- */
+
+.ts-hero-section {
+  padding: 20px 0 40px;
+}
+
+.ts-breadcrumb {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  margin-bottom: 20px;
+  font-size: 11px;
+  color: var(--ts-text);
+}
+
+.ts-breadcrumb a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.ts-breadcrumb a:hover {
+  color: var(--ts-red);
+}
+
+.ts-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 0.8fr);
+  gap: 32px;
+  align-items: center;
+  padding: 24px 24px 24px 20px;
+  background: var(--ts-sand);
+  border-radius: 20px;
+}
+
+.ts-hero-content {
+  padding-left: 8px;
+}
+
+.ts-hero-content h1 {
+  margin-bottom: 12px;
+  font-size: clamp(30px, 3.6vw, 40px);
+  font-weight: 800;
+  line-height: 1.1;
+}
+
+.ts-hero-content p {
+  max-width: 420px;
+  margin: 0 0 16px;
+  font-size: 15px;
+  line-height: 1.65;
+  color: var(--ts-text);
+}
+
+.ts-hero-meta {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--ts-red);
+}
+
+.ts-hero-image {
+  overflow: hidden;
+  border-radius: 12px;
+  aspect-ratio: 628 / 408;  /* rasio asli foto, jadi tidak dipotong atau ditarik */
+  width: 100%;
+  max-width: 440px;         /* tidak jauh melebihi lebar asli foto (628px), supaya tetap tajam */
+  justify-self: end;
+}
+
+.ts-hero-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* ---------- Mengapa penting ---------- */
+
+.ts-why-section {
+  padding: 0 0 64px;
+}
+
+.ts-why {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.2fr);
+  gap: 40px;
+  align-items: start;
+}
+
+.ts-why-text h2 {
+  margin-bottom: 16px;
+  font-size: clamp(26px, 3vw, 34px);
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.ts-why-text p {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.75;
+  color: var(--ts-text);
+}
+
+.ts-why-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.ts-why-card {
+  min-height: 120px;
+  padding: 20px 20px 16px;
+  background: var(--ts-grey);
+  border-radius: 12px;
+}
+
+.ts-why-card h3 {
+  display: flex;
+  align-items: baseline;
+  gap: 14px;
+  margin-bottom: 14px;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.ts-why-card h3 span {
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--ts-red);
+}
+
+.ts-why-card p {
+  margin: 0;
+  font-size: 12px;
+  line-height: 1.6;
+  color: var(--ts-text);
+}
+
+/* ---------- Daftar isi tas ---------- */
+
+.ts-list-section {
+  padding: 56px 0 72px;
+  background: var(--ts-grey);
+}
+
+.ts-item-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-top: 32px;
+}
+
+.ts-item {
+  padding: 24px 24px 22px;
+  background: var(--ts-white);
+  border: 1px solid var(--ts-line);
+  border-radius: var(--ts-radius);
+  transition: box-shadow 0.2s, border-color 0.2s;
+}
+
+.ts-item:hover {
+  border-color: #d9c9c9;
+  box-shadow: 0 6px 20px rgba(28, 34, 48, 0.07);
+}
+
+.ts-item-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 16px;
+}
+
+.ts-item-top > span {
+  font-size: 10px;
+  font-weight: 700;
+  color: var(--ts-red);
+}
+
+.ts-item-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  background: var(--ts-red-soft);
+  color: var(--ts-red);
+  font-size: 20px;
+}
+
+.ts-item h3 {
+  margin-bottom: 8px;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.ts-item p {
+  min-height: 44px;
+  margin: 0;
+  font-size: 12.5px;
+  line-height: 1.65;
+  color: var(--ts-text);
+}
+
+/* ---------- Tips penyimpanan ---------- */
+
+.ts-tips-section {
+  padding: 72px 0 80px;
+}
+
+.ts-tips {
+  display: grid;
+  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1fr);
+  gap: 40px;
+  align-items: center;
+}
+
+.ts-tips-figure {
+  margin: 0;
+}
+
+.ts-tips-figure img {
+  width: 100%;
+  aspect-ratio: 1.15 / 1;
+  object-fit: cover;
+  border-radius: 14px;
+}
+
+.ts-tips-figure figcaption {
+  margin-top: 12px;
+  font-size: 10px;
+  color: var(--ts-text);
+}
+
+.ts-tips-content {
+  padding-left: 8px;
+}
+
+.ts-tips-content h2 {
+  margin-bottom: 24px;
+  font-size: clamp(26px, 3vw, 34px);
+  font-weight: 800;
+}
+
+.ts-tips-list {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.ts-tips-list li {
+  display: flex;
+  gap: 18px;
+  align-items: flex-start;
+}
+
+.ts-tip-no {
+  flex-shrink: 0;
+  width: 20px;
+  padding-top: 2px;
+  font-size: 10px;
+  font-weight: 700;
+  color: var(--ts-red);
+}
+
+.ts-tips-list strong {
+  display: block;
+  margin-bottom: 4px;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--ts-maroon);
+}
+
+.ts-tips-list p {
+  margin: 0;
+  font-size: 12.5px;
+  line-height: 1.6;
+  color: var(--ts-text);
+}
+
+/* ---------- Terus belajar ---------- */
+
+.ts-learn-section {
+  padding: 48px 0 72px;
+  background: var(--ts-grey);
+}
+
+.ts-learn-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 24px;
+  margin-bottom: 24px;
+}
+
+.ts-learn-head h2 {
+  margin-bottom: 6px;
+  font-size: clamp(22px, 2.6vw, 28px);
+  font-weight: 800;
+}
+
+.ts-learn-head p {
+  margin: 0;
+  font-size: 13px;
+  color: var(--ts-text);
+}
+
+.ts-learn-all {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 6px;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--ts-red);
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.ts-learn-all:hover {
+  color: var(--ts-maroon);
+}
+
+.ts-learn-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+
+.ts-learn-card {
+  display: grid;
+  grid-template-columns: 200px minmax(0, 1fr);
+  gap: 20px;
+  padding: 8px;
+  background: var(--ts-white);
+  border: 1px solid var(--ts-line);
+  border-radius: var(--ts-radius);
+}
+
+.ts-learn-card img {
+  width: 100%;
+  height: 100%;
+  min-height: 190px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.ts-learn-body {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 8px 12px 8px 0;
+}
+
+.ts-learn-body .ts-eyebrow {
+  font-size: 8px;
+  margin-bottom: 8px;
+}
+
+.ts-learn-body h3 {
+  margin-bottom: 10px;
+  font-size: 20px;
+  font-weight: 800;
+  line-height: 1.25;
+}
+
+.ts-learn-body p {
+  margin: 0 0 14px;
+  font-size: 12px;
+  line-height: 1.6;
+  color: var(--ts-text);
+}
+
+.ts-learn-body a {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--ts-red);
+  text-decoration: none;
+}
+
+.ts-learn-body a:hover {
+  color: var(--ts-maroon);
+  text-decoration: underline;
+}
+
+/* ---------- Responsif ---------- */
+
+@media (max-width: 991.98px) {
+  .ts-hero,
+  .ts-why,
+  .ts-tips {
+    grid-template-columns: 1fr;
+  }
+
+  .ts-hero {
+    padding: 28px 20px;
+    gap: 28px;
+  }
+
+  .ts-hero-content {
+    padding-left: 0;
+  }
+
+  .ts-tips-content {
+    padding-left: 0;
+  }
+
+  .ts-learn-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .ts-item-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .ts-item p {
+    min-height: 0;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .ts-why-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .ts-learn-head {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .ts-learn-card {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .ts-learn-card img {
+    min-height: 0;
+    aspect-ratio: 16 / 10;
+  }
+
+  .ts-learn-body {
+    padding: 4px 12px 12px;
+  }
+}
